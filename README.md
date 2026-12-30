@@ -1,6 +1,6 @@
 ### Ben Micallef
 
-I build small cybernetic machines that adapt to their environments with cheap current hardware. My company, [Sentinus](https://sentinus-labs.vercel.app), works mainly on autonomy for vehicles that cannot rely on GPS.
+I build small cybernetic machines that adapt to their environments with cheap current hardware.
 
 I'm a DPhil candidate at Oxford, writing on cybernetics and avant-garde language. Before Oxford I did an MRes in architecture and digital theory at the Bartlett and a BA in philosophy and comparative literature at Berkeley.
 
